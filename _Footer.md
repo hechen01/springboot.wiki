@@ -1,0 +1,1 @@
+push of current branch was rejected
